@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Shippo.HttpClients" Version="11.0.221" />
+        <PackageReference Include="Soenneker.Shippo.HttpClients" Version="11.0.222" />
         <PackageReference Include="Soenneker.Shippo.OpenApiClient" Version="11.0.91" />
     </ItemGroup>
 </Project>
